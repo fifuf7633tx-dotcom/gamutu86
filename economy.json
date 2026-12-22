@@ -1,0 +1,7 @@
+{
+  "start_money": 3000, "round_win": 2000, "round_loss": 1000, "kill": 200, "max_money": 16000,
+  "armor_price": 650, "grenade_price": 300, "ammo_price": 200,
+  "rounds_to_win": 5, "bot_kills_to_win": 30, "buy_time": 20, "round_time": 100, "respawn_time": 4,
+  "coins_win": 300, "coins_loss": 100, "coins_per_kill": 10, "xp_win": 150, "xp_loss": 60,
+  "prices": { "deagle": 500, "m590": 800, "model12": 900, "p90": 1200, "woodpecker": 1500, "m4a1": 2000, "awm": 2500 }
+}

@@ -1,0 +1,442 @@
+{
+"chars": [
+{
+"id": "a_patroa",
+"name": "A-Patroa",
+"zip": "chars_1.zip",
+"file": "ch_a_patroa.glb"
+},
+{
+"id": "a124",
+"name": "A124",
+"zip": "chars_1.zip",
+"file": "ch_a124.glb"
+},
+{
+"id": "adam",
+"name": "Adam",
+"zip": "chars_1.zip",
+"file": "ch_adam.glb"
+},
+{
+"id": "alok",
+"name": "Alok",
+"zip": "chars_1.zip",
+"file": "ch_alok.glb"
+},
+{
+"id": "alok_awakening",
+"name": "Alok Awakening",
+"zip": "chars_1.zip",
+"file": "ch_alok_awakening.glb"
+},
+{
+"id": "alvaro",
+"name": "Alvaro",
+"zip": "chars_1.zip",
+"file": "ch_alvaro.glb"
+},
+{
+"id": "alvaro_awakening",
+"name": "Alvaro Awakening",
+"zip": "chars_1.zip",
+"file": "ch_alvaro_awakening.glb"
+},
+{
+"id": "andrew",
+"name": "Andrew",
+"zip": "chars_1.zip",
+"file": "ch_andrew.glb"
+},
+{
+"id": "andrew_awakening",
+"name": "Andrew Awakening",
+"zip": "chars_1.zip",
+"file": "ch_andrew_awakening.glb"
+},
+{
+"id": "antonio",
+"name": "Antonio",
+"zip": "chars_1.zip",
+"file": "ch_antonio.glb"
+},
+{
+"id": "caroline",
+"name": "Caroline",
+"zip": "chars_1.zip",
+"file": "ch_caroline.glb"
+},
+{
+"id": "chrono",
+"name": "Chrono",
+"zip": "chars_1.zip",
+"file": "ch_chrono.glb"
+},
+{
+"id": "clu",
+"name": "Clu",
+"zip": "chars_1.zip",
+"file": "ch_clu.glb"
+},
+{
+"id": "cricketguy",
+"name": "CricketGuy",
+"zip": "chars_1.zip",
+"file": "ch_cricketguy.glb"
+},
+{
+"id": "d_bee",
+"name": "D-bee",
+"zip": "chars_1.zip",
+"file": "ch_d_bee.glb"
+},
+{
+"id": "dasha",
+"name": "Dasha",
+"zip": "chars_1.zip",
+"file": "ch_dasha.glb"
+},
+{
+"id": "dimitri",
+"name": "Dimitri",
+"zip": "chars_1.zip",
+"file": "ch_dimitri.glb"
+},
+{
+"id": "eve",
+"name": "Eve",
+"zip": "chars_1.zip",
+"file": "ch_eve.glb"
+},
+{
+"id": "ford",
+"name": "Ford",
+"zip": "chars_1.zip",
+"file": "ch_ford.glb"
+},
+{
+"id": "hayato",
+"name": "Hayato",
+"zip": "chars_1.zip",
+"file": "ch_hayato.glb"
+},
+{
+"id": "hayato_awakening",
+"name": "Hayato Awakening",
+"zip": "chars_1.zip",
+"file": "ch_hayato_awakening.glb"
+},
+{
+"id": "homer",
+"name": "Homer",
+"zip": "chars_1.zip",
+"file": "ch_homer.glb"
+},
+{
+"id": "ignis",
+"name": "Ignis",
+"zip": "chars_1.zip",
+"file": "ch_ignis.glb"
+},
+{
+"id": "iris",
+"name": "Iris",
+"zip": "chars_1.zip",
+"file": "ch_iris.glb"
+},
+{
+"id": "jai",
+"name": "Jai",
+"zip": "chars_1.zip",
+"file": "ch_jai.glb"
+},
+{
+"id": "joseph",
+"name": "Joseph",
+"zip": "chars_1.zip",
+"file": "ch_joseph.glb"
+},
+{
+"id": "jota",
+"name": "Jota",
+"zip": "chars_1.zip",
+"file": "ch_jota.glb"
+},
+{
+"id": "k",
+"name": "K",
+"zip": "chars_1.zip",
+"file": "ch_k.glb"
+},
+{
+"id": "kairos",
+"name": "Kairos",
+"zip": "chars_1.zip",
+"file": "ch_kairos.glb"
+},
+{
+"id": "kapella",
+"name": "Kapella",
+"zip": "chars_1.zip",
+"file": "ch_kapella.glb"
+},
+{
+"id": "kassie",
+"name": "Kassie",
+"zip": "chars_1.zip",
+"file": "ch_kassie.glb"
+},
+{
+"id": "kelly",
+"name": "Kelly",
+"zip": "chars_2.zip",
+"file": "ch_kelly.glb"
+},
+{
+"id": "kelly_awakening",
+"name": "Kelly Awakening",
+"zip": "chars_2.zip",
+"file": "ch_kelly_awakening.glb"
+},
+{
+"id": "kenta",
+"name": "Kenta",
+"zip": "chars_2.zip",
+"file": "ch_kenta.glb"
+},
+{
+"id": "kla",
+"name": "Kla",
+"zip": "chars_2.zip",
+"file": "ch_kla.glb"
+},
+{
+"id": "koda",
+"name": "Koda",
+"zip": "chars_2.zip",
+"file": "ch_koda.glb"
+},
+{
+"id": "laura",
+"name": "Laura",
+"zip": "chars_2.zip",
+"file": "ch_laura.glb"
+},
+{
+"id": "leon",
+"name": "Leon",
+"zip": "chars_2.zip",
+"file": "ch_leon.glb"
+},
+{
+"id": "lila",
+"name": "Lila",
+"zip": "chars_2.zip",
+"file": "ch_lila.glb"
+},
+{
+"id": "luna",
+"name": "Luna",
+"zip": "chars_2.zip",
+"file": "ch_luna.glb"
+},
+{
+"id": "luqueta",
+"name": "Luqueta",
+"zip": "chars_2.zip",
+"file": "ch_luqueta.glb"
+},
+{
+"id": "maro",
+"name": "Maro",
+"zip": "chars_2.zip",
+"file": "ch_maro.glb"
+},
+{
+"id": "maxim",
+"name": "Maxim",
+"zip": "chars_2.zip",
+"file": "ch_maxim.glb"
+},
+{
+"id": "miguel",
+"name": "Miguel",
+"zip": "chars_2.zip",
+"file": "ch_miguel.glb"
+},
+{
+"id": "misha",
+"name": "Misha",
+"zip": "chars_2.zip",
+"file": "ch_misha.glb"
+},
+{
+"id": "moco",
+"name": "Moco",
+"zip": "chars_2.zip",
+"file": "ch_moco.glb"
+},
+{
+"id": "moco_awakening",
+"name": "Moco Awakening",
+"zip": "chars_2.zip",
+"file": "ch_moco_awakening.glb"
+},
+{
+"id": "morse",
+"name": "Morse",
+"zip": "chars_2.zip",
+"file": "ch_morse.glb"
+},
+{
+"id": "nairi",
+"name": "Nairi",
+"zip": "chars_2.zip",
+"file": "ch_nairi.glb"
+},
+{
+"id": "nero",
+"name": "Nero",
+"zip": "chars_2.zip",
+"file": "ch_nero.glb"
+},
+{
+"id": "nikita",
+"name": "Nikita",
+"zip": "chars_2.zip",
+"file": "ch_nikita.glb"
+},
+{
+"id": "notora",
+"name": "Notora",
+"zip": "chars_2.zip",
+"file": "ch_notora.glb"
+},
+{
+"id": "olivia",
+"name": "Olivia",
+"zip": "chars_2.zip",
+"file": "ch_olivia.glb"
+},
+{
+"id": "orion",
+"name": "Orion",
+"zip": "chars_2.zip",
+"file": "ch_orion.glb"
+},
+{
+"id": "oscar",
+"name": "Oscar",
+"zip": "chars_2.zip",
+"file": "ch_oscar.glb"
+},
+{
+"id": "otho",
+"name": "Otho",
+"zip": "chars_2.zip",
+"file": "ch_otho.glb"
+},
+{
+"id": "paloma",
+"name": "Paloma",
+"zip": "chars_2.zip",
+"file": "ch_paloma.glb"
+},
+{
+"id": "rafael",
+"name": "Rafael",
+"zip": "chars_2.zip",
+"file": "ch_rafael.glb"
+},
+{
+"id": "ray",
+"name": "Ray",
+"zip": "chars_2.zip",
+"file": "ch_ray.glb"
+},
+{
+"id": "rin",
+"name": "Rin",
+"zip": "chars_2.zip",
+"file": "ch_rin.glb"
+},
+{
+"id": "ryden",
+"name": "Ryden",
+"zip": "chars_2.zip",
+"file": "ch_ryden.glb"
+},
+{
+"id": "santino",
+"name": "Santino",
+"zip": "chars_2.zip",
+"file": "ch_santino.glb"
+},
+{
+"id": "shani",
+"name": "Shani",
+"zip": "chars_3.zip",
+"file": "ch_shani.glb"
+},
+{
+"id": "shirou",
+"name": "Shirou",
+"zip": "chars_3.zip",
+"file": "ch_shirou.glb"
+},
+{
+"id": "skyler",
+"name": "Skyler",
+"zip": "chars_3.zip",
+"file": "ch_skyler.glb"
+},
+{
+"id": "sonia",
+"name": "Sonia",
+"zip": "chars_3.zip",
+"file": "ch_sonia.glb"
+},
+{
+"id": "steffie",
+"name": "Steffie",
+"zip": "chars_3.zip",
+"file": "ch_steffie.glb"
+},
+{
+"id": "suzy",
+"name": "Suzy",
+"zip": "chars_3.zip",
+"file": "ch_suzy.glb"
+},
+{
+"id": "tatsuya",
+"name": "Tatsuya",
+"zip": "chars_3.zip",
+"file": "ch_tatsuya.glb"
+},
+{
+"id": "thiva",
+"name": "Thiva",
+"zip": "chars_3.zip",
+"file": "ch_thiva.glb"
+},
+{
+"id": "wolfrahh",
+"name": "Wolfrahh",
+"zip": "chars_3.zip",
+"file": "ch_wolfrahh.glb"
+},
+{
+"id": "wukong",
+"name": "Wukong",
+"zip": "chars_3.zip",
+"file": "ch_wukong.glb"
+},
+{
+"id": "xayne",
+"name": "Xayne",
+"zip": "chars_3.zip",
+"file": "ch_xayne.glb"
+}
+]
+}
